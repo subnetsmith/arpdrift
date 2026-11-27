@@ -1,0 +1,9 @@
+[package]
+name = "arpdrift"
+version = "0.1.0"
+edition = "2021"
+description = "Compare ARP table snapshots and flag MAC changes that can mean ARP spoofing"
+license = "MIT"
+repository = "https://github.com/subnetsmith/arpdrift"
+
+[dependencies]
