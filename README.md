@@ -7,7 +7,7 @@ Compare two saved ARP tables and flag the changes that can mean ARP spoofing, su
 ## Install
 
 ```
-cargo install --git https://github.com/subnetsmith/arpdrift
+cargo install arpdrift
 ```
 
 No Rust? Download a ready-to-run program for Linux, Windows or macOS from [Releases](https://github.com/subnetsmith/arpdrift/releases/latest).
