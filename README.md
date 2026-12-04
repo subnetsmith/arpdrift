@@ -1,5 +1,7 @@
 # arpdrift
 
+[![tests](https://github.com/subnetsmith/arpdrift/actions/workflows/ci.yml/badge.svg)](https://github.com/subnetsmith/arpdrift/actions/workflows/ci.yml)
+
 Compare two saved ARP tables and flag the changes that can mean ARP spoofing, such as your router's IP moving to a new MAC.
 
 ## Install
@@ -7,6 +9,8 @@ Compare two saved ARP tables and flag the changes that can mean ARP spoofing, su
 ```
 cargo install --git https://github.com/subnetsmith/arpdrift
 ```
+
+No Rust? Download a ready-to-run program for Linux, Windows or macOS from [Releases](https://github.com/subnetsmith/arpdrift/releases/latest).
 
 ## Use
 
