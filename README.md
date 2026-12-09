@@ -4,6 +4,11 @@
 
 Compare two saved ARP tables and flag the changes that can mean ARP spoofing, such as your router's IP moving to a new MAC.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/demo-dark.svg">
+  <img alt="Terminal: arpdrift diff samples/before.txt samples/after.txt --gateway 192.168.50.1, with its real output on the included sample" src="docs/demo-light.svg">
+</picture>
+
 ## Install
 
 ```

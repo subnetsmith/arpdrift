@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="841" height="211" viewBox="0 0 841 211" role="img" aria-label="arpdrift diff samples/before.txt samples/after.txt --gateway 192.168.50.1 and its output">
+<rect width="841" height="211" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="840" height="210" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<line x1="0.5" y1="40" x2="840.5" y2="40" stroke="#d0d7de"/>
+<circle cx="24" cy="20" r="5" fill="#d0d7de"/><circle cx="42" cy="20" r="5" fill="#d0d7de"/><circle cx="60" cy="20" r="5" fill="#d0d7de"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13">
+<text x="32" y="77" xml:space="preserve"><tspan fill="#1a7f37">$</tspan> <tspan fill="#1f2328" font-weight="700">arpdrift diff samples/before.txt samples/after.txt --gateway 192.168.50.1</tspan></text>
+<text x="32" y="96" fill="#1f2328" xml:space="preserve"><tspan fill="#cf222e" font-weight="700">HIGH</tspan>  gateway 192.168.50.1 changed MAC: 02:00:5e:10:00:01 -&gt; 02:00:5e:10:00:66</text>
+<text x="32" y="115" fill="#1f2328" xml:space="preserve"><tspan fill="#cf222e" font-weight="700">HIGH</tspan>  02:00:5e:10:00:66 answers for 2 addresses: 192.168.50.1, 192.168.50.66 (includes the gateway)</text>
+<text x="32" y="134" fill="#1f2328" xml:space="preserve"><tspan fill="#0969da" font-weight="700">INFO</tspan>  new 192.168.50.66 at 02:00:5e:10:00:66</text>
+<text x="32" y="153" fill="#1f2328" xml:space="preserve"><tspan fill="#0969da" font-weight="700">INFO</tspan>  new 192.168.50.70 at 02:00:5e:10:00:70</text>
+<text x="32" y="172" fill="#1f2328" xml:space="preserve"><tspan fill="#0969da" font-weight="700">INFO</tspan>  gone 192.168.50.44 (was 02:00:5e:10:00:44)</text>
+<text x="32" y="191" fill="#59636e" xml:space="preserve">summary: 4 entries before, 5 after; 2 high, 0 warn, 3 info</text>
+</g>
+</svg>
